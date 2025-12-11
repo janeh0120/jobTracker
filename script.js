@@ -198,7 +198,7 @@ const renderGrid = async (params = {}) => {
         // Add layered images
         layers.forEach(layer => {
             const img = document.createElement('img')
-            img.src = `./assets/images/${layer.name}`
+            img.src = `.assets/images/${layer.name}`
             img.alt = layer.name.replace('.png', '').replace(/_/g, ' ')
             img.onerror = () => {
                 console.warn(`Failed to load image: ${layer.name}`)
